@@ -1,0 +1,4 @@
+DATASET:
+  NAME: PACS
+  # Domains: art_painting, cartoon, photo, sketch
+  # Source/target domains set via command-line --source-domains / --target-domains

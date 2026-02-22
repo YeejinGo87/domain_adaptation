@@ -1,0 +1,3 @@
+DATASET:
+  NAME: DigitsDG
+  # Domains: mnist, mnist_m, svhn, syn

@@ -1,0 +1,5 @@
+DATASET:
+  NAME: OfficeHomeDG
+  # Domains: art, clipart, product, real_world  (dassl lowercase)
+  # Batch size override: use 4 (see STYLIP)
+  # Override via: DATALOADER.TRAIN_X.BATCH_SIZE 4

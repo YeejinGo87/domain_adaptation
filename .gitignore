@@ -1,0 +1,44 @@
+# Model checkpoints & outputs
+outputs/
+**/outputs/
+
+# PyTorch models
+*.pth
+*.pth.tar
+*.pth.tar-*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Tensorboard
+tensorboard/
+**/tensorboard/
+
+# Dassl (installed separately)
+HSIC_Residual/dassl/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (too large)
+data/
+
+# GOPro (not needed)
+GOPro/
+
+# Misc
+*.log
+wandb/
+*.zip
+DATA/
